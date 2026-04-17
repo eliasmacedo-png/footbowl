@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 23.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 900 1200" style="enable-background:new 0 0 900 1200;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#4CD137;}
+	.st1{fill:none;stroke:#FFFFFF;stroke-width:9;stroke-miterlimit:10;}
+	.st2{display:none;}
+	.st3{display:inline;fill:#F6E58D;}
+	.st4{fill:#F6E58D;}
+</style>
+<g id="Camada_1">
+	<rect class="st0" width="900" height="1200"/>
+	<rect x="42" y="42" class="st1" width="816" height="1116"/>
+	<rect x="42" y="42" class="st1" width="816" height="557.5"/>
+	<rect x="248.5" y="42" class="st1" width="403" height="222.5"/>
+	<rect x="248.5" y="936" class="st1" width="403" height="222.5"/>
+	<path class="st1" d="M450,710.25L450,710.25c-60.75,0-110-49.25-110-110v0c0-60.75,49.25-110,110-110h0c60.75,0,110,49.25,110,110
+		v0C560,661,510.75,710.25,450,710.25z"/>
+</g>
+<g id="Camada_2" class="st2">
+	<circle class="st3" cx="290" cy="599" r="50"/>
+	<circle class="st3" cx="450" cy="440" r="50"/>
+	<circle class="st3" cx="450" cy="760" r="50"/>
+	<circle class="st3" cx="577" cy="264" r="50"/>
+	<circle class="st3" cx="323" cy="264" r="50"/>
+	<circle class="st3" cx="606" cy="599" r="50"/>
+	<circle class="st3" cx="340" cy="929" r="50"/>
+	<circle class="st3" cx="160" cy="829" r="50"/>
+	<circle class="st3" cx="566" cy="929" r="50"/>
+	<circle class="st3" cx="746" cy="829" r="50"/>
+</g>
+<g id="Camada_3" class="st2">
+	<circle class="st3" cx="577" cy="264" r="50"/>
+	<circle class="st3" cx="323" cy="264" r="50"/>
+	<circle class="st3" cx="577" cy="729" r="50"/>
+	<circle class="st3" cx="323" cy="729" r="50"/>
+	<circle class="st3" cx="240" cy="486" r="50"/>
+	<circle class="st3" cx="656" cy="486" r="50"/>
+	<circle class="st3" cx="340" cy="929" r="50"/>
+	<circle class="st3" cx="160" cy="829" r="50"/>
+	<circle class="st3" cx="566" cy="929" r="50"/>
+	<circle class="st3" cx="746" cy="829" r="50"/>
+</g>
+<g id="Camada_4">
+	<circle class="st4" cx="450" cy="270" r="50"/>
+	<circle class="st4" cx="450" cy="760" r="50"/>
+	<circle class="st4" cx="340" cy="929" r="50"/>
+	<circle class="st4" cx="160" cy="829" r="50"/>
+	<circle class="st4" cx="566" cy="929" r="50"/>
+	<circle class="st4" cx="746" cy="829" r="50"/>
+	<circle class="st4" cx="340" cy="559" r="50"/>
+	<circle class="st4" cx="160" cy="459" r="50"/>
+	<circle class="st4" cx="566" cy="559" r="50"/>
+	<circle class="st4" cx="746" cy="459" r="50"/>
+</g>
+</svg>
