@@ -1,0 +1,9 @@
+{
+    "name":"footbowl/admin" ,
+    "autoload":{
+        "psr-4":{
+            "App\\":"app/"
+        }
+    }
+
+}

@@ -1,0 +1,471 @@
+:root{
+    --ver-agua: #a8ffb9;
+    --ver-clar: #5ace2f;
+    --ver-oscr: #4aae29;
+    --cin-medi: #cccccc;
+    --cin-oscr: #0F0F0F;
+
+    --prt: #000000;
+    --z-fixed: 10;
+    --font-medium: .875rem;
+    --font-normal: 1rem;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto-Regular',sans serif;
+    font-style: normal;
+}
+body{
+    font-family: 'Roboto-Regular',sans serif;
+}
+h1{
+    font-family: 'Roboto-Regular',sans serif;
+    font-size: 3rem;
+    font-weight: 500;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    font-family: 'Roboto-Regular',sans serif;
+    font-size: var(--font-normal);
+    font-style: normal;
+	color: #919191;
+}
+/*img{
+    width: 300px;
+}*/
+button i{
+    font-size: 3rem;
+}
+
+/* Barra Superior */
+.barra-logo{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 36px;
+}
+/* Barra Superior */
+
+/* Menu Lateral */
+.menu_lateral{
+    display: flex;
+    opacity: 1;
+    font-size: var(--font-medium);
+    color: var(--cin-oscr);
+    margin: 10px 0 0 25px;
+    font-weight: 300;
+}
+.menu_lateral button{
+    width: 40px;
+    height: 40px;
+    padding: 10px 0 0 4px;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    transition: .2s ease;
+}
+.menu_lateral button:hover{
+    background-color: #ddd;
+    border-radius: 50%;
+}
+.menu_lateral .logo{
+    width: 350px;
+    padding: 20px 0 0 25px;
+}
+/* Menu Lateral */
+
+/* Menu Lateral Escondido */
+.menu_lat{
+    position: absolute;
+    display: block;
+    width: 500px;
+    top:10px;
+    left: -500px;
+    height: 45%;
+    padding: 0 10px 0 25px;
+    border-right: 1px solid #ccc;
+    background-color: #FFF;
+    font-weight: 500;
+    transition: .2s ease;
+    z-index: 10;
+}
+.menu_lat .logo{
+    width: 350px;
+    padding-left: 25px;    
+}
+.menu_lat i {
+    padding-right: 10px;
+}
+.menu_lat,.menu_lat li a{
+    font-size: 1.75rem;
+}
+.menu_lat li.active,.menu_lat li.active a{
+    color: var(--ver-oscr);
+    font-size: 1.75rem;
+}
+.menu_lat li:hover > *{
+    color: var(--ver-oscr);    
+}
+.menu_lat button{
+    border: none;
+    cursor: pointer;
+}
+.menu_lat ul{
+    display: flex;
+    flex-direction: column;
+    font-size: 2.5rem;
+    color: #919191;
+    gap: 20px;
+    margin-top: 20px;
+}
+.menu_lat ul ul{
+    margin-left: 50px;
+}
+/* Menu Lateral Escondido */
+
+/* Menu Inferior */
+.menu_bottom{
+    position: fixed;
+    border-top: 1px solid #ccc;
+    font-size: 1.25rem;
+    bottom: 0vh;
+    width: 100%;   
+    z-index: var(--z-fixed);    
+}
+.menu_bottom ul{
+    display: flex;    
+    flex-direction: row;
+    align-items: center;
+    background-color: white;
+    padding: 20px 0;
+    justify-content: space-around;    
+}
+.menu_bottom li:hover >*{
+    color: #5ace2f;
+}
+.menu_bottom a{
+    font-size: 1rem;
+}
+
+a.submenu{
+    font-size: 2rem;
+    font-weight: 100;
+}
+.menu_bottom ul ul{
+    display: none;
+}
+/* Menu Inferior */
+
+
+.content .paimel__items{
+    display: flex;
+    min-width: 100%;
+    font-style: normal;
+    flex-direction: row;
+    align-items: center;
+}
+.painel_img{
+    width: 180px;
+    height: 180px;
+    aspect-ratio: 2/2;
+    object-fit: contain;
+    margin: 25px;
+    border-radius: 50%;
+}
+.painel_img-time{
+    width: 120px;
+    height: 120px;
+    aspect-ratio: 2/2;
+    object-fit: contain;
+    margin: 25px;
+    border-radius: 50%;
+}
+.tab_box{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 2px solid rgba(229,229,229);
+    font-size: 18px;
+    font-weight: 600;
+    position: relative;
+}
+.tab_box .tab_btn{
+    font-size: 2.2rem;
+    font-weight: 400;
+    color: #919191;
+    background: none;
+    border: none;
+    padding: 50px 18px 0 0;
+    cursor: pointer;
+}
+.tab_box .tab_btn.active{
+    color: var(--ver-oscr);
+}
+.container h1{
+    margin-bottom: 20px;
+}
+.topo-container{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+.subtopo-container{
+    display: flex;
+    width: 95%;
+    justify-content: space-between;
+    margin: 0px 30px;
+}
+.topo-container .classificacao{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 10px;
+}
+.content_box{
+    padding: 20px;
+    min-height: 90dvh;
+}
+.content_box .content{
+    display: none;
+    animation: moving .5s ease;
+}
+
+@keyframes moving {
+    from{transform: translateX(50px);opacity: 0;}
+    to{transform: translateX(0px);opacity: 1;}
+}
+.content_box .content.active{
+    display: block;
+    max-height: 90vh;
+    max-height: 90dvh;
+
+}
+.content_box .content.active .items{
+    display: flex;
+    flex-wrap: wrap;
+    overflow-y: auto;
+}
+.content_box .content.active .items .paimel__items{
+    width: 33%;
+}
+.content_box h2{
+    font-size: 3rem;
+    margin: 20px 0;
+}
+.tit_box{
+    font-size: 2.5rem !important;
+}
+.tab_data,.tab_jogo{
+    padding: 50px 0;
+}
+.res-jogo span{
+    font-size: 2.5rem;
+    background-color: #ddd;
+    padding: 10px 30px;
+    border-radius: 15px;
+}
+.filtro{
+    display: flex;
+    gap: 10px;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    background-color: var(--ver-clar);
+    color: white;
+    font-weight: 500;
+    padding: 10px 30px;
+    font-size: 2.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-rnd{
+    display: flex;
+    align-items: center;
+    background-color: var(--ver-clar);
+    color: white;
+    font-weight: 500;
+    padding: 0px 20px;
+    height: 60px;
+    font-size: 2rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.btn-cad{
+    display: flex;
+    align-items: center;
+    background-color: var(--ver-clar);
+    color: white;
+    font-weight: 500;
+    padding: 0px 20px;
+    height: 60px;    
+    font-size: 2.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.small-box{
+    margin: 10px 0;
+    color: grey;
+    font-size: 2rem;
+}
+.line{
+    position: absolute;
+    top:100px;
+    left: 64px;
+    width: 131px;
+    height: 5px;
+    background-color: var(--ver-oscr);
+    border-radius: 10px;
+    transition: all .3s ease-in-out;
+}
+.valor{
+    position: relative;
+    background-color: lightgray;
+    padding:5px 0 0 10px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.plus{
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-right: 5px;
+}
+.select{
+    font-size: 2rem;
+    background-color: white;
+    border: 1px solid #4aae29;
+    color: #5ace2f;
+    padding: 0px 10px;
+    height: 60px;
+    border-radius: 50px;
+}
+.select:focus{
+    border: 1px solid #4aae29;
+}
+table{
+    width: 100%;
+    margin: 25px 0;
+    border-collapse: collapse;
+}
+table td{
+    margin: 0 8px;
+}
+tbody tr{
+    padding: 2px 0;
+    border-bottom: 1px solid #ccc;
+}
+.tbjogos img{
+	height: 40px;
+	border-radius:50%;
+}
+.tdleft{
+	display: flex;
+    gap: 5px;
+	justify-content: start;
+	align-items: center;
+}
+.tdright{
+	display: flex;
+	justify-content: end;
+	align-items: center;
+}
+.tdgols{
+    width: 10%;
+	text-align: center;
+}
+.tdgols span{
+    background-color: #ddd;
+    border-radius: 15px;
+    padding: 10px 50px;
+}
+/* Torneio Detalhes */
+.torneiodet{
+    font-size: 3rem;
+}
+.torneiodet-cabecalho{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.torneiodet-cabecalho a:nth-child(1){
+    font-size: 3rem;
+}
+.torneiodet_img{
+    height: 150px;
+    height: 150px;
+    aspect-ratio: 2/2;
+    object-fit: contain;
+    border-radius: 50%;
+}
+.torneio_times{
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-y: auto;
+}
+.torneiodet-cabecalho-times{
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+.torneiodet-cabecalho-jogos{
+    padding-top: 20px;    
+    border-bottom: 1px solid #ddd;
+}
+.torneiodet-times{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;    
+}
+.torneiodet-cabecalho-times,.torneiodet-cabecalho-jogos{
+    margin: 0px 20px;
+}
+
+/* Torneio Detalhes */
+.timedet-cabecalho{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;    
+}
+.timedet-cabecalho div{
+    text-align: center;
+}
+
+
+.formtimes{
+    display: flex;
+    gap: 5px;
+    justify-content: space-between;
+}
+
+/* Tabela Classificação */
+.tbclass{
+    width: 100%;
+    font-size: 2rem;
+    font-weight: 400;
+}
+.tbclass td{
+    text-align: center;
+}
+.tbclass td:nth-child(1),.tbclass td:nth-child(2){
+    text-align: left;
+}
+.tbclass img{
+    max-height: 70px !important;
+    max-height: 70px;
+    aspect-ratio: 2/2;
+    object-fit: contain;
+    border-radius: 50%;
+}
